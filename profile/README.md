@@ -1,5 +1,5 @@
 
-# Online Judge 系统 🏆
+# TenJudge 🏆
 
 这是一个 Online Judge 在线评测系统项目，项目采用规范化工程流程开发，覆盖单元测试与集成测试，并基于 GitHub Actions 搭建自动化交付流程，实现自动化测试、Docker 镜像构建与 GHCR 分发，支持容器化部署。
 
